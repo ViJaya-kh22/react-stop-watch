@@ -4,6 +4,14 @@ A simple and responsive Stopwatch application built using **React** and **Tailwi
 This project allows users to start, pause, and reset a timer with time displayed in hours, minutes, seconds, and centiseconds.
 
 ---
+## 📸 Preview
+
+Add a screenshot of the app here.
+
+```
+![Stopwatch Preview](preview.png)
+```
+---
 
 ## 🚀 Features
 
@@ -123,16 +131,6 @@ The application will start on:
 
 ```
 http://localhost:5173
-```
-
----
-
-## 📸 Preview
-
-Add a screenshot of the app here.
-
-```
-![Stopwatch Preview](preview.png)
 ```
 
 ---
